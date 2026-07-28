@@ -1,0 +1,4 @@
+rootProject.name = "App2"
+include("db")
+include("api")
+include("service")
